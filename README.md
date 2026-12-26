@@ -1,49 +1,34 @@
-RupeeLens – Smart Expense Tracker
+# RupeeLens – Smart Expense Tracker
 
 RupeeLens is a full-stack personal finance management web application designed to help users track expenses, manage income, set monthly budgets, and analyse their financial activities through interactive reports.
 
-Features
+## Features
 
-User registration and login
+- User registration and login
+- Password hashing and session-based authentication
+- Interactive financial dashboard
+- Add, edit, delete and search expenses
+- Income management
+- Monthly budget planning
+- Budget overspending warnings
+- Category-wise expense analysis
+- Monthly and yearly financial reports
+- CSV report downloads
+- User profile management
+- Responsive user interface
 
-Secure password hashing and session-based authentication
+## Technology Stack
 
-Interactive financial dashboard
-
-Add, edit, delete, and search expenses
-
-Income management
-
-Monthly budget planning
-
-Budget overspending warnings
-
-Category-wise expense analysis
-
-Monthly and yearly financial reports
-
-CSV report downloads
-
-User profile management
-
-Change password functionality
-
-Responsive user interface
-
-Technology Stack
-
-Frontend: HTML, CSS, JavaScript
-
-Backend: PHP
-
-Database: MySQL
-
-Database Connectivity: PDO
-
-Local Development Server: XAMPP
+- Frontend: HTML, CSS, JavaScript
+- Backend: PHP
+- Database: MySQL
+- Database Connectivity: PDO
+- Local Server: XAMPP
 
 Project Structure
+## Project Structure
 
+<pre>
 RupeeLens/
 │
 ├── assets/
@@ -52,8 +37,7 @@ RupeeLens/
 │   └── images/
 │
 ├── config/
-│   ├── db.example.php
-│   └── db.php (created locally)
+│   └── db.example.php
 │
 ├── database/
 │   └── expensewise_db.sql
@@ -61,28 +45,20 @@ RupeeLens/
 ├── screenshots/
 │   ├── login.png
 │   ├── register.png
+│   ├── dashboard-overview.png
+│   ├── dashboard-details.png
 │   ├── expenses-overview.png
 │   ├── add-expense.png
 │   ├── income-overview.png
 │   ├── add-income.png
+│   ├── budget-overview.png
+│   ├── budget-details.png
 │   ├── reports-overview.png
-│   │
-│   ├── dashboard/
-│   │   ├── dashboard-overview.png
-│   │   └── dashboard-details.png
-│   │
-│   ├── budget/
-│   │   ├── budget-overview.png
-│   │   └── budget-details.png
-│   │
-│   ├── yearly-reports/
-│   │   ├── yearly-overview.png
-│   │   ├── yearly-chart.png
-│   │   └── yearly-category-breakdown.png
-│   │
-│   └── profile/
-│       ├── profile.png
-│       └── change-password.png
+│   ├── yearly-overview.png
+│   ├── yearly-chart.png
+│   ├── yearly-category-breakdown.png
+│   ├── profile.png
+│   └── change-password.png
 │
 ├── index.php
 ├── login.php
@@ -97,182 +73,147 @@ RupeeLens/
 ├── sidebar.php
 ├── .gitignore
 └── README.md
+</pre>
 
-Installation and Setup
+## Installation
 
-Prerequisites
+### Prerequisites
 
-Before running the project, install:
+- XAMPP
+- PHP
+- MySQL
+- Web browser
 
-XAMPP
+### Step 1: Clone the Repository
 
-PHP
-
-MySQL
-
-Web browser
-
-Git
-
-Step 1: Clone the Repository
-
-Open your terminal and execute:
-
+```bash
 git clone https://github.com/sana-codez/RupeeLens.git
+```
 
-Step 2: Move the Project
+### Step 2: Move the Project
 
-Place the cloned RupeeLens folder inside the XAMPP htdocs directory.
+Place the project inside the XAMPP htdocs directory.
 
-Step 3: Start XAMPP
+### Step 3: Create the Database
 
-Open the XAMPP Control Panel.
+1. Start Apache and MySQL in XAMPP.
+2. Open phpMyAdmin.
+3. Create a database named `expensewise_db`.
+4. Import `database/expensewise_db.sql`.
 
-Start Apache.
+### Step 4: Configure Database Connection
 
-Start MySQL.
+1. Open the config folder.
+2. Copy `db.example.php`.
+3. Rename the copied file to `db.php`.
+4. Update the database credentials if required.
 
-Step 4: Create the Database
+### Step 5: Run the Application
 
-Open phpMyAdmin at http://localhost/phpmyadmin/.
-
-Create a database named expensewise_db.
-
-Select the newly created database.
-
-Import the SQL file located at database/expensewise_db.sql.
-
-Step 5: Configure Database Connection
-
-Open the config folder.
-
-Copy db.example.php.
-
-Rename the copied file to db.php.
-
-Open db.php and configure your database credentials.
-
-For a default XAMPP installation, the database settings are generally:
-
-Host: localhost
-
-Database: expensewise_db
-
-Username: root
-
-Password: Empty (default XAMPP configuration)
-
-Step 6: Run the Application
-
-Open your browser and visit:
+Open the following URL in your browser:
 
 http://localhost/RupeeLens/
 
-Register a new account and start using RupeeLens.
+Register a new account and start using the application.
 
-Database Tables
+## Database Tables
 
-The application uses the following MySQL tables:
+- users
+- expenses
+- income
+- budgets
 
-users: Stores registered user information.
 
-expenses: Stores users' expense records.
+## Application Screenshots
 
-income: Stores users' income records.
+## 1. Authentication
 
-budgets: Stores monthly budget information.
+### Login Page
 
-Application Screenshots
+![Login Page](https://raw.githubusercontent.com/sana-codez/RupeeLens/main/login.png)
 
-1. Authentication
+### Registration Page
 
-Login Page
+![Registration Page](https://raw.githubusercontent.com/sana-codez/RupeeLens/main/register.png)
 
-![Login Page](screenshots/login.png)
 
-Registration Page
+## 2. Dashboard
 
-![Registration Page](screenshots/register.png)
+### Dashboard Overview
 
-2. Dashboard
+![Dashboard Overview](https://raw.githubusercontent.com/sana-codez/RupeeLens/main/dashboard-overview.png)
 
-Dashboard Overview
+### Dashboard Details
 
-![Dashboard Overview](screenshots/dashboard/dashboard-overview.png)
+![Dashboard Details](https://raw.githubusercontent.com/sana-codez/RupeeLens/main/dashboard-details.png)
 
-Dashboard Details
+## 3. Expense Management
 
-![Dashboard Details](screenshots/dashboard/dashboard-details.png)
+### Expenses Overview
 
-3. Expense Management
+![Expenses Overview](https://raw.githubusercontent.com/sana-codez/RupeeLens/main/expenses-overview.png)
 
-Expenses Overview
+### Add Expense
 
-![Expenses Overview](screenshots/expenses-overview.png)
+![Add Expense](https://raw.githubusercontent.com/sana-codez/RupeeLens/main/add-expense.png)
 
-Add Expense
+## 4. Income Management
 
-![Add Expense](screenshots/add-expense.png)
+### Income Overview
 
-4. Income Management
+![Income Overview](https://raw.githubusercontent.com/sana-codez/RupeeLens/main/income-overview.png)
 
-Income Overview
+### Add Income
 
-![Income Overview](screenshots/income-overview.png)
+![Add Income](https://raw.githubusercontent.com/sana-codez/RupeeLens/main/add-income.png)
 
-Add Income
+## 5. Budget Management
 
-![Add Income](screenshots/add-income.png)
+### Budget Overview
 
-5. Budget Management
+![Budget Overview](https://raw.githubusercontent.com/sana-codez/RupeeLens/main/budget-overview.png)
 
-Budget Overview
+### Budget Details
 
-![Budget Overview](screenshots/budget/budget-overview.png)
+![Budget Details](https://raw.githubusercontent.com/sana-codez/RupeeLens/main/budget-details.png)
 
-Budget Details
+## 6. Financial Reports
 
-![Budget Details](screenshots/budget/budget-details.png)
+### Reports Overview
 
-6. Financial Reports
+![Reports Overview](https://raw.githubusercontent.com/sana-codez/RupeeLens/main/reports-overview.png)
 
-Reports Overview
+### Yearly Report Overview
 
-![Reports Overview](screenshots/reports-overview.png)
+![Yearly Report Overview](https://raw.githubusercontent.com/sana-codez/RupeeLens/main/yearly-overview.png)
 
-Yearly Report Overview
+### Yearly Financial Chart
 
-![Yearly Report Overview](screenshots/yearly-reports/yearly-overview.png)
+![Yearly Financial Chart](https://raw.githubusercontent.com/sana-codez/RupeeLens/main/yearly-chart.png)
 
-Yearly Financial Chart
+### Yearly Category Breakdown
 
-![Yearly Financial Chart](screenshots/yearly-reports/yearly-chart.png)
+![Yearly Category Breakdown](https://raw.githubusercontent.com/sana-codez/RupeeLens/main/yearly-category-breakdown.png)
 
-Yearly Breakdown
 
-![Yearly Category Breakdown](screenshots/yearly-reports/yearly-category-breakdown.png)
+## 7. Profile Management
 
-7. Profile Management
+### User Profile
 
-User Profile
+![User Profile](https://raw.githubusercontent.com/sana-codez/RupeeLens/main/profile.png)
 
-![User Profile](screenshots/profile/profile.png)
+### Change Password
 
-Change Password
+![Change Password](https://raw.githubusercontent.com/sana-codez/RupeeLens/main/change-password.png)
 
-![Change Password](screenshots/profile/change-password.png)
 
-Future Improvements
+## Future Improvements
 
-Recurring expense tracking
+- Recurring expense tracking
+- Financial forecasting
+- Budget notifications
+- Mobile application support
 
-Financial forecasting
+## Author
 
-Automated budget notifications
-
-Mobile application support
-
-Author
-
-Sana Badager
-
+Developed by Sana Badager
