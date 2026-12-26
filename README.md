@@ -179,10 +179,6 @@ Register a new account and start using the application.
 
 ## 6. Financial Reports
 
-### Reports Overview
-
-![Reports Overview](https://raw.githubusercontent.com/sana-codez/RupeeLens/main/reports-overview.png)
-
 ### Yearly Report Overview
 
 ![Yearly Report Overview](https://raw.githubusercontent.com/sana-codez/RupeeLens/main/yearly-overview.png)
